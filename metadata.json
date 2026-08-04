@@ -1,0 +1,6 @@
+{
+  "name": "SmartTransit AI",
+  "description": "Real-Time Public Transport Tracking and Management System with AI ETA, Crowd Prediction, Dynamic Scheduling, Safety SOS, and City Analytics.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
