@@ -17,7 +17,10 @@ View your app in AI Studio: https://ai.studio/apps/d09e62b8-c0d1-49dd-8d5a-c69d5
 1. Install dependencies:
    `npm install`
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
+3. ## 🎥 Prototype Demonstration
+
+[▶️ Watch AI Missing Person Detection Prototype](https://youtu.be/z6_WYPX91TM)
+4. Run the app:
    `npm run dev`
 =======
 # Real-time-public-transport-tracking-for-small-cities
